@@ -1,0 +1,6 @@
+{
+  "name": "Sunset LA Bail Bonds",
+  "description": "Friendly, modern voice assistant for instant bail bonds help and appointment booking in Los Angeles.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
